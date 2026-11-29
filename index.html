@@ -28,18 +28,21 @@
 
   <header class="nav" id="nav">
     <div class="wrap nav-in">
-      <a class="logo" href="/" aria-label="Bryndeli home">
-        <svg viewBox="0 0 200 200" aria-hidden="true">
-          <circle class="ring-a" cx="100" cy="100" r="76" fill="none" stroke="#2F5D4E" stroke-width="11" stroke-linecap="round" stroke-dasharray="310 138"/>
-          <circle class="ring-b" cx="100" cy="100" r="48" fill="none" stroke="#2F5D4E" stroke-width="9" stroke-linecap="round" stroke-dasharray="206 88"/>
-          <circle class="core" cx="100" cy="100" r="17" fill="#C9614A"/>
-        </svg>
-        bryndeli
-      </a>
+      <a class="logo" href="/" aria-label="Bryndeli home"><svg viewBox="0 0 200 200" aria-hidden="true"><circle class="ring-a" cx="100" cy="100" r="76" fill="none" stroke="#2F5D4E" stroke-width="11" stroke-linecap="round" stroke-dasharray="310 138"/><circle class="ring-b" cx="100" cy="100" r="48" fill="none" stroke="#2F5D4E" stroke-width="9" stroke-linecap="round" stroke-dasharray="206 88"/><circle class="core" cx="100" cy="100" r="17" fill="#C9614A"/></svg>bryndeli</a>
       <nav class="nav-links" aria-label="Main">
         <a href="/carers">Bryndeli Match</a>
         <a href="/circle">Bryndeli Circle</a>
-        <a class="cta" href="/carers">I'm a carer</a>
+        <a class="cta ghost" href="/hire">I'm hiring</a>
+      </nav>
+      <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+        <svg class="i-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <nav class="menu" id="menu" aria-label="Mobile">
+        <a href="/" aria-current="page">Home</a>
+        <a href="/carers">Bryndeli Match</a>
+        <a href="/circle">Bryndeli Circle</a>
+        <a href="/hire">I'm hiring</a>
       </nav>
     </div>
   </header>
@@ -59,30 +62,48 @@
           <span class="w" style="--i:7"><span>are</span></span>
           <span class="w" style="--i:8"><span><em>connected.</em></span></span>
         </h1>
-        <p class="lede fade" style="--d:900ms">Bryndeli builds simple tools for the people who give care and the people who arrange it.</p>
-        <div class="actions fade" style="--d:1050ms">
-          <a class="btn" data-magnet href="/carers">Go to Bryndeli Match <span class="arr">→</span></a>
-          <a class="btn ghost" data-magnet href="/circle">Go to Bryndeli Circle</a>
+        <p class="lede fade" style="--d:900ms">Simple tools for the people who give care and the people who arrange it. Checked carers, close to home, and everyone kept in the loop.</p>
+        <p class="who-label fade" style="--d:1000ms">Who are you?</p>
+        <div class="doors fade" style="--d:1050ms">
+          <a class="door" href="/carers">
+            <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 12 5a5.5 5.5 0 0 0-10 3.5c0 2.3 1.5 4 3 5.5l7 7z"/></svg></span>
+            <b>I'm a carer</b><small>Find work nearby. Always free.</small>
+          </a>
+          <a class="door" href="/hire">
+            <span class="ico t"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9v12h14V9"/><path d="M10 21v-6h4v6"/></svg></span>
+            <b>I'm a family</b><small>Find a checked carer for someone you love.</small>
+          </a>
+          <a class="door" href="/hire">
+            <span class="ico b"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 7h6M9 11h6M9 15h3"/></svg></span>
+            <b>I run a care service</b><small>Agencies and care homes hiring locally.</small>
+          </a>
         </div>
       </div>
 
-      <div class="art" id="art" aria-hidden="true">
-        <svg class="big" viewBox="0 0 200 200">
-          <circle class="ring-a" cx="100" cy="100" r="76" fill="none" stroke="#2F5D4E" stroke-width="6" stroke-linecap="round" stroke-dasharray="310 138"/>
-          <circle class="ring-b" cx="100" cy="100" r="48" fill="none" stroke="#2F5D4E" stroke-width="5" stroke-linecap="round" stroke-dasharray="206 88"/>
-          <circle cx="100" cy="100" r="92" fill="none" stroke="#2F5D4E" stroke-opacity=".18" stroke-dasharray="2 7"/>
-          <circle class="core" cx="100" cy="100" r="17" fill="#C9614A"/>
-        </svg>
-        <div class="chip c1"><span class="av">AM</span><div><b>New match near TF4</b><small>Days, 20 hrs · Telford</small></div></div>
-        <div class="chip c2"><span class="av t">✓</span><div><b>References checked</b><small>ID · Right to work · DBS</small></div></div>
-        <div class="chip c3"><span class="av h">J</span><div><b>Jo is coming at 4pm</b><small>Handover note updated</small></div></div>
+      <div class="hero-panel" aria-hidden="true">
+        <div class="pcard r1">
+          <span class="lbl">Bryndeli Match</span>
+          <div class="row"><span class="av">AM</span><div><b>New match near TF4</b><small>Days, 20 hrs · Family · £14.50/hr</small></div></div>
+          <div class="tags"><span>ID checked</span><span>DBS</span><span>Right to work</span></div>
+        </div>
+        <div class="ppill"><span><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>References checked</div>
+        <div class="pcard r2">
+          <span class="lbl t">Bryndeli Circle · Today</span>
+          <div class="tl"><i></i><div><b>Jo is coming at 4pm</b><small>Handover note updated</small></div></div>
+          <div class="tl"><i class="t"></i><div><b>Physio on Thursday</b><small>10:30, at home</small></div></div>
+        </div>
       </div>
     </section>
 
-    <div class="marquee" aria-hidden="true">
-      <div class="track">
-        <span>Telford</span><span>Shrewsbury</span><span>Wellington</span><span>Newport</span><span>Oswestry</span><span>Bridgnorth</span><span>Ludlow</span><span>Market Drayton</span>
-        <span>Telford</span><span>Shrewsbury</span><span>Wellington</span><span>Newport</span><span>Oswestry</span><span>Bridgnorth</span><span>Ludlow</span><span>Market Drayton</span>
+    <div class="wrap">
+      <div class="trust rv">
+        <b>Every carer is checked before any introduction</b>
+        <ul>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="12" r="2.5"/><path d="M14 10h4M14 14h3"/></svg>Photo ID</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M8 12l3 3 5-6"/></svg>Right to work</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>DBS status</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>References</li>
+        </ul>
       </div>
     </div>
 
@@ -124,33 +145,136 @@
       </div>
     </section>
 
-    <section class="sec band">
+    <section class="sec" style="background:var(--oat-deep)">
       <div class="wrap">
-        <p class="kicker rv">What we promise</p>
-        <h2 class="rv" style="--rd:80ms">Small promises, kept properly.</h2>
-        <div class="bgrid">
-          <article class="ben rv"><div class="num"><span data-count="0" data-prefix="£">£0</span></div><h3>Free for carers</h3><p>Carers never pay to join or to be introduced. Not now, not later.</p></article>
-          <article class="ben rv" style="--rd:120ms"><div class="num"><span data-count="4">0</span> checks</div><h3>Checked properly</h3><p>We check ID, right to work and references, and confirm DBS status before any introduction.</p></article>
-          <article class="ben rv" style="--rd:240ms"><div class="num">TF &amp; SY</div><h3>Local first</h3><p>We're starting in Telford and Shropshire, so every match is close to home.</p></article>
+        <p class="kicker rv">How it works</p>
+        <h2 class="rv" style="--rd:80ms">Three steps, <em>whichever side you're on.</em></h2>
+        <div class="how2">
+          <article class="rv">
+            <h3>For carers</h3>
+            <div class="s"><span class="n">1</span><div><b>Sign up free</b><p>Tell us your area, hours and the care you give.</p></div></div>
+            <div class="s"><span class="n">2</span><div><b>Get checked once</b><p>ID, right to work, references and DBS status. We never ask you to pay.</p></div></div>
+            <div class="s"><span class="n">3</span><div><b>Get introduced nearby</b><p>Families and care services close to you get in touch.</p></div></div>
+            <a class="go" href="/carers">Join as a carer →</a>
+          </article>
+          <article class="t rv" style="--rd:120ms">
+            <h3>For families and care services</h3>
+            <div class="s"><span class="n">1</span><div><b>Tell us what you need</b><p>Hours, type of care and where.</p></div></div>
+            <div class="s"><span class="n">2</span><div><b>Meet checked carers</b><p>Only carers who've passed every check, all local.</p></div></div>
+            <div class="s"><span class="n">3</span><div><b>Stay in the loop</b><p>Use Circle to keep the whole family up to date.</p></div></div>
+            <a class="go" href="/hire">Start hiring →</a>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="closing wrap">
-      <svg class="sym rv" viewBox="0 0 200 200" aria-hidden="true">
-        <circle class="ring-a" cx="100" cy="100" r="76" fill="none" stroke="#2F5D4E" stroke-width="11" stroke-linecap="round" stroke-dasharray="310 138"/>
-        <circle class="ring-b" cx="100" cy="100" r="48" fill="none" stroke="#2F5D4E" stroke-width="9" stroke-linecap="round" stroke-dasharray="206 88"/>
-        <circle class="core" cx="100" cy="100" r="17" fill="#C9614A"/>
-      </svg>
-      <h2 class="rv">Built in England, for the people who keep care going.</h2>
-      <p class="rv" style="--rd:100ms">Bryndeli Ltd is a UK company. We keep personal information to the minimum we need, and we never sell it.</p>
+    <section class="sec">
+      <div class="wrap local">
+        <div>
+          <p class="kicker rv">Local first</p>
+          <h2 class="rv" style="--rd:80ms">Close to home, across <em>Telford and Shropshire.</em></h2>
+          <p class="lede rv" style="--rd:120ms">We're starting small on purpose, so every match is a short trip, not a long drive. More towns soon.</p>
+          <div class="towns rv" style="--rd:160ms"><span>Telford</span><span>Shrewsbury</span><span>Wellington</span><span>Newport</span><span>Oswestry</span><span>Bridgnorth</span><span>Ludlow</span><span>Market Drayton</span></div>
+        </div>
+        <div class="map rv" style="--rd:120ms">
+          <svg viewBox="0 0 520 440" role="img" aria-label="Map of the towns we cover: Oswestry, Market Drayton, Newport, Wellington, Telford, Shrewsbury, Bridgnorth and Ludlow">
+            <path d="M60 70 C120 20 260 30 380 40 C450 46 470 100 460 160 C470 230 450 300 420 330 C380 380 320 420 250 410 C190 400 170 340 150 290 C120 230 60 200 40 150 C30 120 40 90 60 70 Z" fill="#fff" stroke="#CFE0D6" stroke-width="3"/>
+            <path d="M78 84 Q160 120 234 174 T390 192 Q404 240 406 282 M234 174 Q244 280 250 378 M390 192 Q420 160 426 138 Q400 100 374 60" fill="none" stroke="#D9CFC2" stroke-width="2" stroke-dasharray="5 7"/>
+            <circle cx="390" cy="192" r="34" fill="#2F5D4E" opacity=".14"/>
+            <g font-family="Inter, sans-serif" font-size="15" font-weight="600" fill="#2A2520">
+              <circle cx="78" cy="84" r="7" fill="#2F5D4E"/><text x="92" y="89">Oswestry</text>
+              <circle cx="374" cy="60" r="7" fill="#2F5D4E"/><text x="388" y="65">Market Drayton</text>
+              <circle cx="426" cy="138" r="7" fill="#2F5D4E"/><text x="380" y="124">Newport</text>
+              <circle cx="354" cy="180" r="7" fill="#2F5D4E"/><text x="342" y="170" text-anchor="end">Wellington</text>
+              <circle cx="390" cy="192" r="11" fill="#C9614A" stroke="#fff" stroke-width="3"/><text x="406" y="214" font-size="17" font-weight="700">Telford</text>
+              <circle cx="234" cy="174" r="7" fill="#2F5D4E"/><text x="220" y="200" text-anchor="end">Shrewsbury</text>
+              <circle cx="406" cy="282" r="7" fill="#2F5D4E"/><text x="392" y="287" text-anchor="end">Bridgnorth</text>
+              <circle cx="250" cy="378" r="7" fill="#2F5D4E"/><text x="264" y="383">Ludlow</text>
+            </g>
+            <text x="24" y="424" font-family="Inter, sans-serif" font-size="12" fill="#4A423A">Not to scale</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec band">
+      <div class="wrap cband">
+        <div>
+          <span class="wl-badge rv"><i></i>Bryndeli Circle · Early access</span>
+          <h2 class="rv" style="--rd:80ms">No more “did anyone tell <em>Mum's carer?</em>”</h2>
+          <p class="lede rv" style="--rd:120ms">One shared timeline for the family and the carers. Changes, appointments and visits, all in one place.</p>
+          <ul class="rv" style="--rd:160ms"><li>See who's visiting today</li><li>Know when medication changes</li><li>Never miss the next appointment</li></ul>
+          <a class="btn rv" data-magnet href="/circle">Join early access <span class="arr">→</span></a>
+        </div>
+        <div class="phone flat rv" role="img" aria-label="Example Circle timeline: Jo arriving at 4pm, a medication change, and physio on Thursday">
+          <div class="phone-in" aria-hidden="true">
+            <div class="phone-head"><b>Mum's care</b><span>Circle</span></div>
+            <span class="day">Today</span>
+            <div class="item" style="--t:.4s"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><b>Jo arriving at 4pm</b><small>Evening visit</small></div></div>
+            <div class="item" style="--t:.7s"><span class="ico t"><svg viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="6" rx="3"/><path d="M12 9v6"/></svg></span><div><b>Medication change</b><small>New dose from Monday, added by Sarah</small></div></div>
+            <span class="day">Coming up</span>
+            <div class="item" style="--t:1s"><span class="ico b"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><b>Physio, Thursday</b><small>10:30 at home</small></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap">
+        <p class="kicker rv">What we promise</p>
+        <h2 class="rv" style="--rd:80ms">Small promises, kept properly.</h2>
+        <div class="bgrid four">
+          <article class="price rv"><div class="amt"><span data-count="0" data-prefix="£">£0</span></div><h3>Free for carers</h3><p>Carers never pay to join or to be introduced. Not now, not later.</p></article>
+          <article class="price rv" style="--rd:100ms"><div class="amt"><span data-count="4">4</span></div><h3>Checks, done properly</h3><p>ID, right to work and references, and DBS status confirmed, before any introduction.</p></article>
+          <article class="price rv" style="--rd:200ms"><div class="amt"><span data-count="8">8</span></div><h3>Local towns</h3><p>Telford and Shropshire first, so every match is close to home.</p></article>
+          <article class="price rv" style="--rd:300ms"><div class="amt">0</div><h3>Data sold</h3><p>We keep personal information to the minimum we need, and never sell it.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec band" id="faq">
+      <div class="wrap">
+        <p class="kicker rv">FAQ</p>
+        <h2 class="rv" style="--rd:80ms">Questions people ask</h2>
+        <div class="faq">
+          <details class="rv"><summary>Is it really free for carers?</summary><p>Yes. Carers never pay to join, be checked or be introduced. We will never ask you for money.</p></details>
+          <details class="rv" style="--rd:70ms"><summary>What do families and care services pay?</summary><p>Nothing to get a shortlist. You pay one introduction fee, only when you hire. <a href="/hire#pricing" style="text-decoration:underline">See pricing</a>.</p></details>
+          <details class="rv" style="--rd:140ms"><summary>How do you check carers?</summary><p>We check photo ID, right to work in the UK and references, and confirm DBS status, before anyone is introduced.</p></details>
+          <details class="rv" style="--rd:210ms"><summary>When does Bryndeli Circle open?</summary><p>We're opening to founding families in small groups early next year. <a href="/circle#waitlist" style="text-decoration:underline">Join early access</a> and we'll let you know first.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap">
+        <div class="contact rv">
+          <div>
+            <h2>Talk to a real person.</h2>
+            <p>We're a small team in Shropshire. Ask us anything about care, checks or getting started.</p>
+          </div>
+          <a class="mail" href="mailto:hello@bryndeli.co.uk"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>hello@bryndeli.co.uk</a>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <div class="wrap foot">
-      <span>© 2026 Bryndeli Ltd</span>
-      <span><a href="/carers">Bryndeli Match</a> · <a href="/circle">Bryndeli Circle</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></span>
+  <footer class="site">
+    <div class="wrap">
+      <div class="fcols">
+        <div>
+          <span class="fbrand"><svg viewBox="0 0 200 200" aria-hidden="true"><circle class="ring-a" cx="100" cy="100" r="76" fill="none" stroke="#CFE0D6" stroke-width="11" stroke-linecap="round" stroke-dasharray="310 138"/><circle class="ring-b" cx="100" cy="100" r="48" fill="none" stroke="#CFE0D6" stroke-width="9" stroke-linecap="round" stroke-dasharray="206 88"/><circle class="core" cx="100" cy="100" r="17" fill="#C9614A"/></svg>bryndeli</span>
+          <p>Built in England, for the people who keep care going.</p>
+        </div>
+        <div>
+          <h4>Products</h4>
+          <ul><li><a href="/carers">Bryndeli Match for carers</a></li><li><a href="/hire">Bryndeli Match for hiring</a></li><li><a href="/circle">Bryndeli Circle</a></li></ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul><li><a href="/">Home</a></li><li><a href="mailto:hello@bryndeli.co.uk">hello@bryndeli.co.uk</a></li><li><a href="/privacy">Privacy</a></li><li><a href="/terms">Terms</a></li></ul>
+        </div>
+      </div>
+      <div class="fbase"><span>© 2026 Bryndeli Ltd · Registered in England &amp; Wales</span><span>We keep personal information to the minimum we need, and never sell it.</span></div>
     </div>
   </footer>
 

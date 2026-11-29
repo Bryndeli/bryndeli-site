@@ -27,8 +27,22 @@
   <div class="progress" id="progress"></div>
   <header class="nav" id="nav">
     <div class="wrap nav-in">
-      <a class="logo" href="/" aria-label="Bryndeli home"><svg viewBox="0 0 200 200" aria-hidden="true"><circle class="ring-a" cx="100" cy="100" r="76" fill="none" stroke="#2F5D4E" stroke-width="11" stroke-linecap="round" stroke-dasharray="310 138"/><circle class="ring-b" cx="100" cy="100" r="48" fill="none" stroke="#2F5D4E" stroke-width="9" stroke-linecap="round" stroke-dasharray="206 88"/><circle class="core" cx="100" cy="100" r="17" fill="#C9614A"/></svg>bryndeli<span class="tag">Circle</span></a>
-      <nav class="nav-links" aria-label="Main"><a class="cta" href="#waitlist">Join early access</a></nav>
+      <a class="logo" href="/" aria-label="Bryndeli home"><svg viewBox="0 0 200 200" aria-hidden="true"><circle class="ring-a" cx="100" cy="100" r="76" fill="none" stroke="#2F5D4E" stroke-width="11" stroke-linecap="round" stroke-dasharray="310 138"/><circle class="ring-b" cx="100" cy="100" r="48" fill="none" stroke="#2F5D4E" stroke-width="9" stroke-linecap="round" stroke-dasharray="206 88"/><circle class="core" cx="100" cy="100" r="17" fill="#C9614A"/></svg>bryndeli</a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="/carers">Bryndeli Match</a>
+        <a href="/circle" aria-current="page">Bryndeli Circle</a>
+        <a class="cta ghost" href="/hire">I'm hiring</a>
+      </nav>
+      <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+        <svg class="i-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <nav class="menu" id="menu" aria-label="Mobile">
+        <a href="/">Home</a>
+        <a href="/carers">Bryndeli Match</a>
+        <a href="/circle" aria-current="page">Bryndeli Circle</a>
+        <a href="/hire">I'm hiring</a>
+      </nav>
     </div>
   </header>
   <main>
@@ -37,7 +51,7 @@
         <span class="eyebrow fade"><i></i>Early access opening soon</span>
         <h1 data-split>Everyone caring for Mum knows <em>what changed today.</em></h1>
         <p class="lede fade" style="--d:900ms">Bryndeli keeps your family and your carers on the same page. Set up the care plan once, and every carer can ask it questions on their phone, see what's new since their last visit and leave a note for whoever comes next.</p>
-        <div class="actions fade" style="--d:1050ms"><a class="btn " data-magnet href="#waitlist">Join the early access list <span class="arr">→</span></a></div>
+        <div class="actions fade" style="--d:1050ms"><a class="btn" data-magnet href="#waitlist">Join the early access list <span class="arr">→</span></a><a class="btn ghost" data-magnet href="#pricing">See pricing</a></div>
         <p class="sub fade" style="--d:1150ms">£15 a month per household. Founding families pay £9 a month for their first year.</p>
       </div>
       <div class="phone" role="img" aria-label="A carer's phone showing what changed since their last visit and an answer from the care plan">
@@ -54,10 +68,18 @@
 
     <section class="sec band">
       <div class="wrap">
-        <p class="kicker rv">The problem</p>
-        <div class="story">
-          <h2 class="rv" style="--rd:80ms;max-width:760px">You shouldn't have to be the only one who knows.</h2>
-          <p class="rv" style="--rd:120ms">You're organising care around a job, a family and a group chat that never stops. A new tablet from the GP, a fall on Tuesday, a carer who's never met Dad before. The important things live in your head, a notebook by the kettle and 300 WhatsApp messages. When something gets missed, you're the one who finds out.</p>
+        <div class="story2">
+          <div class="story">
+            <p class="kicker rv">Sound familiar?</p>
+            <h2 class="rv" style="--rd:80ms;max-width:760px">You shouldn't have to be the only one who knows.</h2>
+            <p class="rv" style="--rd:120ms">You're organising care around a job, a family and a group chat that never stops. A new tablet from the GP, a fall on Tuesday, a carer who's never met Dad before. The important things live in your head, a notebook by the kettle and 300 WhatsApp messages. When something gets missed, you're the one who finds out.</p>
+          </div>
+          <div class="scatter rv" style="--rd:160ms">
+            <small>Where the important things live today</small>
+            <div><span class="ico t"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 2a3.5 3.5 0 0 0-3.4 4.3A3.5 3.5 0 0 0 4 12a3.5 3.5 0 0 0 3 5.5A3.5 3.5 0 0 0 12 20V4.5A2.5 2.5 0 0 0 9.5 2z"/><path d="M14.5 2a3.5 3.5 0 0 1 3.4 4.3A3.5 3.5 0 0 1 20 12a3.5 3.5 0 0 1-3 5.5A3.5 3.5 0 0 1 12 20"/></svg></span>Your head</div>
+            <div><span class="ico b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h12a2 2 0 0 1 2 2v14H6a2 2 0 0 1-2-2z"/><path d="M8 8h6M8 12h6"/></svg></span>A notebook by the kettle</div>
+            <div><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>300 WhatsApp messages</div>
+          </div>
         </div>
       </div>
     </section>
@@ -74,16 +96,20 @@
       <div class="wrap">
         <p class="kicker rv">Who it's for</p>
         <h2 class="rv" style="--rd:80ms">Made for families who run care themselves</h2>
-        <div class="pills rv" style="margin-top:40px"><span style="--k:0;background:rgba(248,237,224,.08);color:var(--oat);border-color:rgba(248,237,224,.2);box-shadow:none">Families who employ their own personal assistants, through direct payments or their own money</span><span style="--k:1;background:rgba(248,237,224,.08);color:var(--oat);border-color:rgba(248,237,224,.2);box-shadow:none">Adult children organising a parent's care at home, often from a distance</span><span style="--k:2;background:rgba(248,237,224,.08);color:var(--oat);border-color:rgba(248,237,224,.2);box-shadow:none">Anyone whose relative's care is spread across family, private carers and agency visits</span></div>
+        <div class="tiles">
+          <div class="tile rv"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="20" height="13" rx="2"/><path d="M2 10h20M6 15h4"/></svg></span>Families who employ their own personal assistants, through direct payments or their own money</div>
+          <div class="tile rv" style="--rd:100ms"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>Adult children organising a parent's care at home, often from a distance</div>
+          <div class="tile rv" style="--rd:200ms"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M15 14.5c2.8 0 5 2.2 5 5"/></svg></span>Anyone whose relative's care is spread across family, private carers and agency visits</div>
+        </div>
       </div>
     </section>
 
-    <section class="sec">
+    <section class="sec" id="pricing">
       <div class="wrap">
         <p class="kicker rv">Pricing</p>
         <h2 class="rv" style="--rd:80ms">Simple pricing</h2>
         <div class="prices">
-          <article class="price feat rv"><span class="badge">Limited places</span><h3>Founding family</h3><div class="amt">£9<small>a month for 12 months</small></div><p>Everything, up to 10 carers, and a direct say in what we build next.</p></article>
+          <article class="price feat rv"><span class="badge">Limited places</span><h3>Founding family</h3><div class="amt">£9<small>a month for 12 months</small></div><p>Everything, up to 10 carers, and a direct say in what we build next.</p><a class="btn" data-magnet href="#waitlist" style="margin-top:22px;position:relative;z-index:1;background:var(--oat);color:var(--pine-deep)">Claim a founding place <span class="arr">→</span></a></article>
           <article class="price rv" style="--rd:120ms"><span class="kicker">Standard</span><h3>Household</h3><div class="amt">£15<small>a month</small></div><p>Everything, up to 10 carers.</p></article>
         </div>
       </div>
@@ -137,10 +163,23 @@
       </div>
     </section>
   </main>
-  <footer>
-    <div class="wrap foot">
-      <span>© 2026 Bryndeli Ltd</span>
-      <span><a href="/">Bryndeli</a> · <a href="/carers">Bryndeli Match</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></span>
+  <footer class="site">
+    <div class="wrap">
+      <div class="fcols">
+        <div>
+          <span class="fbrand"><svg viewBox="0 0 200 200" aria-hidden="true"><circle class="ring-a" cx="100" cy="100" r="76" fill="none" stroke="#CFE0D6" stroke-width="11" stroke-linecap="round" stroke-dasharray="310 138"/><circle class="ring-b" cx="100" cy="100" r="48" fill="none" stroke="#CFE0D6" stroke-width="9" stroke-linecap="round" stroke-dasharray="206 88"/><circle class="core" cx="100" cy="100" r="17" fill="#C9614A"/></svg>bryndeli</span>
+          <p>Built in England, for the people who keep care going.</p>
+        </div>
+        <div>
+          <h4>Products</h4>
+          <ul><li><a href="/carers">Bryndeli Match for carers</a></li><li><a href="/hire">Bryndeli Match for hiring</a></li><li><a href="/circle">Bryndeli Circle</a></li></ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul><li><a href="/">Home</a></li><li><a href="mailto:hello@bryndeli.co.uk">hello@bryndeli.co.uk</a></li><li><a href="/privacy">Privacy</a></li><li><a href="/terms">Terms</a></li></ul>
+        </div>
+      </div>
+      <div class="fbase"><span>© 2026 Bryndeli Ltd · Registered in England &amp; Wales</span><span>We keep personal information to the minimum we need, and never sell it.</span></div>
     </div>
   </footer>
   <script src="/assets/js/v2.js"></script>

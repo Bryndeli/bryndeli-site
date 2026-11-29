@@ -27,8 +27,22 @@
   <div class="progress" id="progress"></div>
   <header class="nav" id="nav">
     <div class="wrap nav-in">
-      <a class="logo" href="/" aria-label="Bryndeli home"><svg viewBox="0 0 200 200" aria-hidden="true"><circle class="ring-a" cx="100" cy="100" r="76" fill="none" stroke="#2F5D4E" stroke-width="11" stroke-linecap="round" stroke-dasharray="310 138"/><circle class="ring-b" cx="100" cy="100" r="48" fill="none" stroke="#2F5D4E" stroke-width="9" stroke-linecap="round" stroke-dasharray="206 88"/><circle class="core" cx="100" cy="100" r="17" fill="#C9614A"/></svg>bryndeli<span class="tag">Match</span></a>
-      <nav class="nav-links" aria-label="Main"><a href="/carers">Looking for care work?</a><a class="cta" href="#request">Find a carer</a></nav>
+      <a class="logo" href="/" aria-label="Bryndeli home"><svg viewBox="0 0 200 200" aria-hidden="true"><circle class="ring-a" cx="100" cy="100" r="76" fill="none" stroke="#2F5D4E" stroke-width="11" stroke-linecap="round" stroke-dasharray="310 138"/><circle class="ring-b" cx="100" cy="100" r="48" fill="none" stroke="#2F5D4E" stroke-width="9" stroke-linecap="round" stroke-dasharray="206 88"/><circle class="core" cx="100" cy="100" r="17" fill="#C9614A"/></svg>bryndeli</a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="/carers">Bryndeli Match</a>
+        <a href="/circle">Bryndeli Circle</a>
+        <a class="cta ghost" href="/hire" aria-current="page">I'm hiring</a>
+      </nav>
+      <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+        <svg class="i-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <nav class="menu" id="menu" aria-label="Mobile">
+        <a href="/">Home</a>
+        <a href="/carers">Bryndeli Match</a>
+        <a href="/circle">Bryndeli Circle</a>
+        <a href="/hire" aria-current="page">I'm hiring</a>
+      </nav>
     </div>
   </header>
   <main>
@@ -37,7 +51,8 @@
         <span class="eyebrow fade"><i></i>Telford and Shropshire</span>
         <h1 data-split>Find a carer you can <em>trust,</em> close to home.</h1>
         <p class="lede fade" style="--d:900ms">Tell us what help you need. We shortlist local carers who've already been checked, and you choose who's right.</p>
-        <div class="actions fade" style="--d:1050ms"><a class="btn " data-magnet href="#request">Tell us what you need <span class="arr">→</span></a></div>
+        <div class="actions fade" style="--d:1050ms"><a class="btn" data-magnet href="#request">Tell us what you need <span class="arr">→</span></a><a class="btn ghost" data-magnet href="#pricing">See pricing</a></div>
+        <div class="hero-ticks fade" style="--d:1150ms"><span>Free shortlist</span><span>Pay only when you hire</span><span>Every carer checked</span></div>
       </div>
       <div class="stack fade" style="--d:400ms" aria-hidden="true">
         <header><span>Your shortlist</span><b>TF4 · mornings</b></header>
@@ -54,11 +69,13 @@
         <h2 class="rv" style="--rd:80ms">Families, agencies and care homes.</h2>
         <div class="aud">
           <article class="card white rv" data-tilt>
+            <span class="ico t"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9v12h14V9"/><path d="M10 21v-6h4v6"/></svg></span>
             <h3>For families</h3>
             <p>Hiring a carer or PA privately, paying yourself or through direct payments.</p>
             <ul><li>Regular visits, live in care or a few hours a week</li><li>Carers who live nearby, so cover is easier</li><li>Help with contracts and paperwork if you're new to employing someone</li></ul>
           </article>
           <article class="card pine rv" style="--rd:120ms" data-tilt>
+            <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 7h6M9 11h6M9 15h3"/></svg></span>
             <h3>For agencies and care homes</h3>
             <p>Filling shifts or permanent roles with local carers.</p>
             <ul><li>A shortlist of carers looking for work in your area</li><li>Checks done before introduction, so onboarding is quicker</li><li>No recruitment agency mark up</li></ul>
@@ -87,7 +104,7 @@
       </div>
     </section>
 
-    <section class="sec band">
+    <section class="sec band" id="pricing">
       <div class="wrap checks">
         <div>
           <p class="kicker rv">Pricing</p>
@@ -140,10 +157,23 @@
       </div>
     </section>
   </main>
-  <footer>
-    <div class="wrap foot">
-      <span>© 2026 Bryndeli Ltd</span>
-      <span><a href="/">Bryndeli</a> · <a href="/carers">Find care work</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></span>
+  <footer class="site">
+    <div class="wrap">
+      <div class="fcols">
+        <div>
+          <span class="fbrand"><svg viewBox="0 0 200 200" aria-hidden="true"><circle class="ring-a" cx="100" cy="100" r="76" fill="none" stroke="#CFE0D6" stroke-width="11" stroke-linecap="round" stroke-dasharray="310 138"/><circle class="ring-b" cx="100" cy="100" r="48" fill="none" stroke="#CFE0D6" stroke-width="9" stroke-linecap="round" stroke-dasharray="206 88"/><circle class="core" cx="100" cy="100" r="17" fill="#C9614A"/></svg>bryndeli</span>
+          <p>Built in England, for the people who keep care going.</p>
+        </div>
+        <div>
+          <h4>Products</h4>
+          <ul><li><a href="/carers">Bryndeli Match for carers</a></li><li><a href="/hire">Bryndeli Match for hiring</a></li><li><a href="/circle">Bryndeli Circle</a></li></ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul><li><a href="/">Home</a></li><li><a href="mailto:hello@bryndeli.co.uk">hello@bryndeli.co.uk</a></li><li><a href="/privacy">Privacy</a></li><li><a href="/terms">Terms</a></li></ul>
+        </div>
+      </div>
+      <div class="fbase"><span>© 2026 Bryndeli Ltd · Registered in England &amp; Wales</span><span>We keep personal information to the minimum we need, and never sell it.</span></div>
     </div>
   </footer>
   <script src="/assets/js/v2.js"></script>
