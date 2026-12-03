@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Terms of Service — Bryndeli</title>
 <meta name="description" content="The terms and conditions that govern your use of the Bryndeli website and service.">
-<meta name="theme-color" content="#F8EDE0">
+<meta name="theme-color" content="#FAF7F2">
 <meta name="robots" content="index, follow">
 
 <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
@@ -13,60 +13,46 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="/assets/styles/base.css">
-<link rel="stylesheet" href="/assets/styles/legal.css">
+<link rel="stylesheet" href="/assets/styles/v2.css">
 </head>
 <body>
-
-<div class="container">
-
-  <nav>
-    <a href="/" class="logo-lockup" aria-label="Bryndeli home">
-      <svg viewBox="0 0 200 200" aria-hidden="true">
-        <circle cx="100" cy="100" r="76" fill="none" stroke="#2F5D4E" stroke-width="11" stroke-linecap="round" stroke-dasharray="310 138" transform="rotate(-32 100 100)"/>
-        <circle cx="100" cy="100" r="48" fill="none" stroke="#2F5D4E" stroke-width="9" stroke-linecap="round" stroke-dasharray="206 88" transform="rotate(64 100 100)"/>
-        <circle cx="100" cy="100" r="17" fill="#C9614A"/>
-      </svg>
-      <span class="word">bryndeli</span>
-    </a>
-    <a href="/" class="nav-back">← Back to home</a>
-  </nav>
-
-  <nav class="legal-cross-nav" aria-label="Legal documents">
-    <span class="group-label">Legal</span>
-    <a href="/legal/privacy.html">Privacy Policy</a>
-    <a href="/legal/terms.html" class="active" aria-current="page">Terms of Service</a>
-  </nav>
-
-  <header class="page-head">
-    <div class="eyebrow">Terms</div>
-    <h1>Terms of Service</h1>
-    <div class="meta">
-      <span>Effective: 3 May 2026</span>
-      <span>Last updated: 3 May 2026</span>
-      <span>Version 1.0</span>
-    </div>
-    <div class="status-pill" role="status" aria-label="Document status">
-      <span class="status-dot" aria-hidden="true"></span>
-      Draft · Under solicitor review
+  <div class="progress" id="progress"></div>
+  <header class="nav" id="nav">
+    <div class="wrap nav-in">
+      <a class="logo" href="/" aria-label="Bryndeli home"><svg viewBox="0 0 200 200" aria-hidden="true"><circle class="ring-a" cx="100" cy="100" r="76" fill="none" stroke="#2F5D4E" stroke-width="11" stroke-linecap="round" stroke-dasharray="310 138"/><circle class="ring-b" cx="100" cy="100" r="48" fill="none" stroke="#2F5D4E" stroke-width="9" stroke-linecap="round" stroke-dasharray="206 88"/><circle class="core" cx="100" cy="100" r="17" fill="#C9614A"/></svg>bryndeli</a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="/carers">Bryndeli Match</a>
+        <a href="/circle">Bryndeli Circle</a>
+        <a class="cta ghost" href="/hire">I'm hiring</a>
+      </nav>
+      <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+        <svg class="i-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <nav class="menu" id="menu" aria-label="Mobile">
+        <a href="/">Home</a>
+        <a href="/carers">Bryndeli Match</a>
+        <a href="/circle">Bryndeli Circle</a>
+        <a href="/hire">I'm hiring</a>
+      </nav>
     </div>
   </header>
 
-  <main>
+  <main class="legal">
+    <section class="wrap legal-hero">
+      <p class="kicker">Legal</p>
+      <h1>Terms of Service</h1>
+      <div class="legal-meta"><span>Effective: 3 May 2026</span><span>Last updated: 3 May 2026</span><span>Version 1.0</span></div>
+      <p class="legal-status" role="status"><i aria-hidden="true"></i>Draft · Under solicitor review</p>
+      <nav class="legal-tabs" aria-label="Legal documents"><a href="/legal/privacy.html">Privacy Policy</a><a href="/legal/terms.html" aria-current="page">Terms of Service</a></nav>
+    </section>
 
-    <p>These Terms of Service ("Terms") govern your use of the website at <a href="https://bryndeli.co.uk" class="link">bryndeli.co.uk</a> ("the Site") and the Bryndeli software service ("the Service"), provided by <strong>Bryndeli Ltd</strong>, a company registered in England and Wales ("Bryndeli," "we," "us").</p>
-
-    <p>By using the Site or Service, you agree to these Terms. If you do not agree, do not use them.</p>
-
-    <div class="callout">
-      <strong>Note about access:</strong> Access to the Service is currently available to organisations through a separate written customer agreement. These Terms govern general use of the Site and any Service trial. The customer agreement takes precedence over these Terms for paying customers in the event of any conflict.
-    </div>
-
-    <div class="toc">
-      <h3>Contents</h3>
-      <ol>
+    <div class="wrap legal-body">
+      <aside class="legal-toc" aria-label="On this page">
+        <h2>On this page</h2>
+        <ol>
         <li><a href="#definitions">Definitions</a></li>
         <li><a href="#using-site">Using the Site</a></li>
         <li><a href="#service-access">Access to the Service</a></li>
@@ -85,131 +71,157 @@
         <li><a href="#general">General</a></li>
         <li><a href="#contact">Contact</a></li>
       </ol>
+      </aside>
+      <article class="legal-doc">
+
+        <p>These Terms of Service ("Terms") govern your use of the website at <a href="https://bryndeli.co.uk" class="link">bryndeli.co.uk</a> ("the Site") and the Bryndeli software service ("the Service"), provided by <strong>Bryndeli Ltd</strong>, a company registered in England and Wales ("Bryndeli," "we," "us").</p>
+
+        <p>By using the Site or Service, you agree to these Terms. If you do not agree, do not use them.</p>
+
+        <div class="callout">
+          <strong>Note about access:</strong> Access to the Service is currently available to organisations through a separate written customer agreement. These Terms govern general use of the Site and any Service trial. The customer agreement takes precedence over these Terms for paying customers in the event of any conflict.
+        </div>
+
+
+        <h2 id="definitions"><span class="section-num">i.</span>Definitions</h2>
+        <dl class="definition-list">
+          <dt>"Customer Data"</dt>
+          <dd>Any data, content, or material that you or your organisation upload to, generate within, or process through the Service. This includes care plans, handover notes, and any other documents you provide.</dd>
+          <dt>"Output"</dt>
+          <dd>Any content generated by the Service in response to a query, including AI-generated summaries, briefs, and answers.</dd>
+          <dt>"Service"</dt>
+          <dd>The Bryndeli software service, including any associated mobile or web applications, features, and updates.</dd>
+          <dt>"Site"</dt>
+          <dd>The website at bryndeli.co.uk and any subdomains.</dd>
+          <dt>"User"</dt>
+          <dd>Any individual who accesses the Site or Service.</dd>
+        </dl>
+
+        <h2 id="using-site"><span class="section-num">ii.</span>Using the Site</h2>
+        <p>The Site is intended to provide information about Bryndeli and our Service. You may browse the Site freely. We may change, suspend, or discontinue any part of the Site at any time without notice.</p>
+        <p>Some pages or features may require you to provide information (for example, a demo request or waitlist sign-up). You agree to provide accurate, current, and complete information.</p>
+
+        <h2 id="service-access"><span class="section-num">iii.</span>Access to the Service</h2>
+        <p>Access to the Service requires a separate written agreement with Bryndeli ("Customer Agreement") between Bryndeli and your organisation. The Customer Agreement sets out specific commercial terms, service levels, data processing arrangements, and support obligations.</p>
+        <p>If you are using the Service on behalf of an organisation, you confirm that you have authority to bind that organisation to these Terms and the Customer Agreement.</p>
+
+        <h2 id="acceptable-use"><span class="section-num">iv.</span>Acceptable use</h2>
+        <p>You agree not to:</p>
+        <ul class="list">
+          <li>Use the Site or Service for any unlawful purpose or in violation of any applicable law, including UK data protection law.</li>
+          <li>Attempt to gain unauthorised access to the Site, Service, or any related systems.</li>
+          <li>Interfere with, disrupt, or place an unreasonable load on the Site or Service.</li>
+          <li>Use any automated means (including bots, scrapers, or crawlers) to access the Site or Service except those expressly permitted by us, such as standard search-engine indexing.</li>
+          <li>Reverse engineer, decompile, or attempt to extract the source code of the Service except to the extent permitted by applicable law.</li>
+          <li>Upload or transmit any content that contains malware, is fraudulent, or infringes the rights of any third party.</li>
+          <li>Use the Output to make critical clinical decisions without independent verification by a qualified care professional (see <a href="#ai-disclaimer" class="link">section v</a>).</li>
+        </ul>
+
+        <h2 id="ai-disclaimer"><span class="section-num">v.</span>AI outputs and clinical decisions</h2>
+        <p>The Service uses artificial intelligence to summarise, organise, and surface information from care plans and related documents. While we work hard to make the Service accurate and useful, AI-generated Output:</p>
+        <ul class="list">
+          <li>May contain errors, omissions, or misinterpretations of source material.</li>
+          <li>Is provided as an aid to qualified care professionals, not as a substitute for clinical judgement, professional training, or direct review of source documents.</li>
+          <li>Should not be solely relied upon to make decisions that could affect the safety, health, or wellbeing of any service user, including (without limitation) decisions about medication, treatment, or escalation.</li>
+        </ul>
+
+        <div class="callout">
+          <strong>Important.</strong> Carers and care managers using the Service must continue to follow their employer's policies, professional codes of conduct, and clinical protocols. The Service is a companion tool, not a replacement for trained care professionals.
+        </div>
+
+        <h2 id="your-content"><span class="section-num">vi.</span>Your content</h2>
+        <p>You retain all rights in your Customer Data. By uploading Customer Data to the Service, you grant Bryndeli a limited, non-exclusive licence to host, process, and display the Customer Data solely as needed to provide the Service to your organisation.</p>
+        <p>You are responsible for ensuring that you have all necessary rights, consents, and lawful bases to upload Customer Data to the Service, including (where applicable) lawful bases under UK GDPR for processing personal data of service users, employees, and other individuals.</p>
+        <p>We will not use Customer Data to train AI models without your organisation's express written consent.</p>
+
+        <h2 id="our-content"><span class="section-num">vii.</span>Our content and IP</h2>
+        <p>All intellectual property rights in the Site, the Service, our software, designs, brand, and any documentation belong to Bryndeli or our licensors. We grant you a limited, non-exclusive, non-transferable licence to use the Site and Service in accordance with these Terms and the Customer Agreement (where applicable).</p>
+        <p>You may not copy, modify, distribute, sell, or lease any part of the Site or Service, or reverse engineer or attempt to extract the source code, except as expressly permitted.</p>
+
+        <h2 id="fees"><span class="section-num">viii.</span>Fees and payment</h2>
+        <p>Use of the Site is free. Use of the Service requires a paid subscription under a Customer Agreement, except for any free trial we may offer.</p>
+        <p>Fees, payment terms, and refund policy are set out in the Customer Agreement and any associated order form. Fees are exclusive of VAT unless stated otherwise.</p>
+
+        <h2 id="confidentiality"><span class="section-num">ix.</span>Confidentiality</h2>
+        <p>Each party agrees to protect the other's confidential information using the same degree of care it uses to protect its own confidential information of similar importance, and in any case no less than a reasonable standard of care. Confidential information does not include information that is publicly available, independently developed, or required to be disclosed by law.</p>
+
+        <h2 id="warranties"><span class="section-num">x.</span>Warranties and disclaimers</h2>
+        <p>We provide the Site on an "as-is" basis. We make no warranties, express or implied, regarding the Site, including warranties of merchantability, fitness for a particular purpose, or non-infringement.</p>
+        <p>Warranties and service-level commitments specific to the Service are set out in the Customer Agreement.</p>
+        <p>To the maximum extent permitted by law, we disclaim all warranties not expressly stated in these Terms or the Customer Agreement.</p>
+
+        <h2 id="liability"><span class="section-num">xi.</span>Limitation of liability</h2>
+        <p>Nothing in these Terms limits or excludes either party's liability for:</p>
+        <ul class="list">
+          <li>Death or personal injury caused by negligence.</li>
+          <li>Fraud or fraudulent misrepresentation.</li>
+          <li>Any other liability that cannot be limited or excluded under English law.</li>
+        </ul>
+        <p>Subject to the above, and to the maximum extent permitted by law:</p>
+        <ul class="list">
+          <li>Neither party will be liable to the other for any indirect, special, incidental, consequential, or punitive damages, or for any loss of profits, revenue, business, or data.</li>
+          <li>Bryndeli's total aggregate liability arising under or in connection with these Terms (including any liability arising from the Site) is limited to £100, except where the parties have entered into a Customer Agreement that sets a higher liability cap, in which case that cap applies.</li>
+        </ul>
+
+        <h2 id="indemnity"><span class="section-num">xii.</span>Indemnity</h2>
+        <p>You agree to indemnify and hold Bryndeli harmless from any claims, damages, losses, or expenses (including reasonable legal fees) arising from your breach of these Terms or your unlawful use of the Site or Service.</p>
+        <p>Indemnity provisions specific to the Service (including IP infringement indemnities) are set out in the Customer Agreement.</p>
+
+        <h2 id="term"><span class="section-num">xiii.</span>Term and termination</h2>
+        <p>These Terms apply for as long as you use the Site. We may suspend or terminate your access to the Site at any time, with or without notice, including if we reasonably believe you have breached these Terms.</p>
+        <p>Termination of any Customer Agreement is governed by the terms of that agreement.</p>
+        <p>Sections that by their nature should survive termination (including sections vi, vii, ix, x, xi, xii, xv, and xvi) will survive.</p>
+
+        <h2 id="changes"><span class="section-num">xiv.</span>Changes to these Terms</h2>
+        <p>We may update these Terms from time to time. The "Last updated" date at the top of this page reflects the most recent version. For material changes, we will give reasonable notice — including, where appropriate, an in-product notice or email to active users.</p>
+        <p>Your continued use of the Site after changes take effect constitutes acceptance of the updated Terms. If you do not agree, you must stop using the Site.</p>
+
+        <h2 id="governing-law"><span class="section-num">xv.</span>Governing law</h2>
+        <p>These Terms are governed by the laws of England and Wales. Any disputes arising under or in connection with these Terms are subject to the exclusive jurisdiction of the courts of England and Wales.</p>
+
+        <h2 id="general"><span class="section-num">xvi.</span>General</h2>
+        <ul class="list">
+          <li><strong>Entire agreement.</strong> These Terms (together with our Privacy Policy and any Customer Agreement) constitute the entire agreement between you and Bryndeli regarding the subject matter, and supersede any prior agreements or communications on that subject.</li>
+          <li><strong>Severability.</strong> If any provision of these Terms is held to be invalid or unenforceable, the remaining provisions will continue in full force and effect.</li>
+          <li><strong>No waiver.</strong> Failure to enforce any provision of these Terms is not a waiver of that provision or any other.</li>
+          <li><strong>Assignment.</strong> You may not assign or transfer these Terms without our prior written consent. We may assign these Terms in connection with a merger, acquisition, or sale of all or part of our business.</li>
+          <li><strong>Third parties.</strong> No third party has any rights to enforce these Terms under the Contracts (Rights of Third Parties) Act 1999.</li>
+          <li><strong>Force majeure.</strong> Neither party is liable for failure to perform due to causes beyond reasonable control, including acts of God, war, civil disturbance, or failure of internet infrastructure.</li>
+        </ul>
+
+        <h2 id="contact"><span class="section-num">xvii.</span>Contact</h2>
+        <p>For questions about these Terms, contact us at:</p>
+        <p>
+          <strong>Bryndeli Ltd</strong><br>
+          Telford, United Kingdom<br>
+          Email: <a href="mailto:hello@bryndeli.co.uk" class="link">hello@bryndeli.co.uk</a>
+        </p>
+
+  </article>
     </div>
-
-    <h2 id="definitions"><span class="section-num">i.</span>Definitions</h2>
-    <dl class="definition-list">
-      <dt>"Customer Data"</dt>
-      <dd>Any data, content, or material that you or your organisation upload to, generate within, or process through the Service. This includes care plans, handover notes, and any other documents you provide.</dd>
-      <dt>"Output"</dt>
-      <dd>Any content generated by the Service in response to a query, including AI-generated summaries, briefs, and answers.</dd>
-      <dt>"Service"</dt>
-      <dd>The Bryndeli software service, including any associated mobile or web applications, features, and updates.</dd>
-      <dt>"Site"</dt>
-      <dd>The website at bryndeli.co.uk and any subdomains.</dd>
-      <dt>"User"</dt>
-      <dd>Any individual who accesses the Site or Service.</dd>
-    </dl>
-
-    <h2 id="using-site"><span class="section-num">ii.</span>Using the Site</h2>
-    <p>The Site is intended to provide information about Bryndeli and our Service. You may browse the Site freely. We may change, suspend, or discontinue any part of the Site at any time without notice.</p>
-    <p>Some pages or features may require you to provide information (for example, a demo request or waitlist sign-up). You agree to provide accurate, current, and complete information.</p>
-
-    <h2 id="service-access"><span class="section-num">iii.</span>Access to the Service</h2>
-    <p>Access to the Service requires a separate written agreement with Bryndeli ("Customer Agreement") between Bryndeli and your organisation. The Customer Agreement sets out specific commercial terms, service levels, data processing arrangements, and support obligations.</p>
-    <p>If you are using the Service on behalf of an organisation, you confirm that you have authority to bind that organisation to these Terms and the Customer Agreement.</p>
-
-    <h2 id="acceptable-use"><span class="section-num">iv.</span>Acceptable use</h2>
-    <p>You agree not to:</p>
-    <ul class="list">
-      <li>Use the Site or Service for any unlawful purpose or in violation of any applicable law, including UK data protection law.</li>
-      <li>Attempt to gain unauthorised access to the Site, Service, or any related systems.</li>
-      <li>Interfere with, disrupt, or place an unreasonable load on the Site or Service.</li>
-      <li>Use any automated means (including bots, scrapers, or crawlers) to access the Site or Service except those expressly permitted by us, such as standard search-engine indexing.</li>
-      <li>Reverse engineer, decompile, or attempt to extract the source code of the Service except to the extent permitted by applicable law.</li>
-      <li>Upload or transmit any content that contains malware, is fraudulent, or infringes the rights of any third party.</li>
-      <li>Use the Output to make critical clinical decisions without independent verification by a qualified care professional (see <a href="#ai-disclaimer" class="link">section v</a>).</li>
-    </ul>
-
-    <h2 id="ai-disclaimer"><span class="section-num">v.</span>AI outputs and clinical decisions</h2>
-    <p>The Service uses artificial intelligence to summarise, organise, and surface information from care plans and related documents. While we work hard to make the Service accurate and useful, AI-generated Output:</p>
-    <ul class="list">
-      <li>May contain errors, omissions, or misinterpretations of source material.</li>
-      <li>Is provided as an aid to qualified care professionals, not as a substitute for clinical judgement, professional training, or direct review of source documents.</li>
-      <li>Should not be solely relied upon to make decisions that could affect the safety, health, or wellbeing of any service user, including (without limitation) decisions about medication, treatment, or escalation.</li>
-    </ul>
-
-    <div class="callout">
-      <strong>Important.</strong> Carers and care managers using the Service must continue to follow their employer's policies, professional codes of conduct, and clinical protocols. The Service is a companion tool, not a replacement for trained care professionals.
-    </div>
-
-    <h2 id="your-content"><span class="section-num">vi.</span>Your content</h2>
-    <p>You retain all rights in your Customer Data. By uploading Customer Data to the Service, you grant Bryndeli a limited, non-exclusive licence to host, process, and display the Customer Data solely as needed to provide the Service to your organisation.</p>
-    <p>You are responsible for ensuring that you have all necessary rights, consents, and lawful bases to upload Customer Data to the Service, including (where applicable) lawful bases under UK GDPR for processing personal data of service users, employees, and other individuals.</p>
-    <p>We will not use Customer Data to train AI models without your organisation's express written consent.</p>
-
-    <h2 id="our-content"><span class="section-num">vii.</span>Our content and IP</h2>
-    <p>All intellectual property rights in the Site, the Service, our software, designs, brand, and any documentation belong to Bryndeli or our licensors. We grant you a limited, non-exclusive, non-transferable licence to use the Site and Service in accordance with these Terms and the Customer Agreement (where applicable).</p>
-    <p>You may not copy, modify, distribute, sell, or lease any part of the Site or Service, or reverse engineer or attempt to extract the source code, except as expressly permitted.</p>
-
-    <h2 id="fees"><span class="section-num">viii.</span>Fees and payment</h2>
-    <p>Use of the Site is free. Use of the Service requires a paid subscription under a Customer Agreement, except for any free trial we may offer.</p>
-    <p>Fees, payment terms, and refund policy are set out in the Customer Agreement and any associated order form. Fees are exclusive of VAT unless stated otherwise.</p>
-
-    <h2 id="confidentiality"><span class="section-num">ix.</span>Confidentiality</h2>
-    <p>Each party agrees to protect the other's confidential information using the same degree of care it uses to protect its own confidential information of similar importance, and in any case no less than a reasonable standard of care. Confidential information does not include information that is publicly available, independently developed, or required to be disclosed by law.</p>
-
-    <h2 id="warranties"><span class="section-num">x.</span>Warranties and disclaimers</h2>
-    <p>We provide the Site on an "as-is" basis. We make no warranties, express or implied, regarding the Site, including warranties of merchantability, fitness for a particular purpose, or non-infringement.</p>
-    <p>Warranties and service-level commitments specific to the Service are set out in the Customer Agreement.</p>
-    <p>To the maximum extent permitted by law, we disclaim all warranties not expressly stated in these Terms or the Customer Agreement.</p>
-
-    <h2 id="liability"><span class="section-num">xi.</span>Limitation of liability</h2>
-    <p>Nothing in these Terms limits or excludes either party's liability for:</p>
-    <ul class="list">
-      <li>Death or personal injury caused by negligence.</li>
-      <li>Fraud or fraudulent misrepresentation.</li>
-      <li>Any other liability that cannot be limited or excluded under English law.</li>
-    </ul>
-    <p>Subject to the above, and to the maximum extent permitted by law:</p>
-    <ul class="list">
-      <li>Neither party will be liable to the other for any indirect, special, incidental, consequential, or punitive damages, or for any loss of profits, revenue, business, or data.</li>
-      <li>Bryndeli's total aggregate liability arising under or in connection with these Terms (including any liability arising from the Site) is limited to £100, except where the parties have entered into a Customer Agreement that sets a higher liability cap, in which case that cap applies.</li>
-    </ul>
-
-    <h2 id="indemnity"><span class="section-num">xii.</span>Indemnity</h2>
-    <p>You agree to indemnify and hold Bryndeli harmless from any claims, damages, losses, or expenses (including reasonable legal fees) arising from your breach of these Terms or your unlawful use of the Site or Service.</p>
-    <p>Indemnity provisions specific to the Service (including IP infringement indemnities) are set out in the Customer Agreement.</p>
-
-    <h2 id="term"><span class="section-num">xiii.</span>Term and termination</h2>
-    <p>These Terms apply for as long as you use the Site. We may suspend or terminate your access to the Site at any time, with or without notice, including if we reasonably believe you have breached these Terms.</p>
-    <p>Termination of any Customer Agreement is governed by the terms of that agreement.</p>
-    <p>Sections that by their nature should survive termination (including sections vi, vii, ix, x, xi, xii, xv, and xvi) will survive.</p>
-
-    <h2 id="changes"><span class="section-num">xiv.</span>Changes to these Terms</h2>
-    <p>We may update these Terms from time to time. The "Last updated" date at the top of this page reflects the most recent version. For material changes, we will give reasonable notice — including, where appropriate, an in-product notice or email to active users.</p>
-    <p>Your continued use of the Site after changes take effect constitutes acceptance of the updated Terms. If you do not agree, you must stop using the Site.</p>
-
-    <h2 id="governing-law"><span class="section-num">xv.</span>Governing law</h2>
-    <p>These Terms are governed by the laws of England and Wales. Any disputes arising under or in connection with these Terms are subject to the exclusive jurisdiction of the courts of England and Wales.</p>
-
-    <h2 id="general"><span class="section-num">xvi.</span>General</h2>
-    <ul class="list">
-      <li><strong>Entire agreement.</strong> These Terms (together with our Privacy Policy and any Customer Agreement) constitute the entire agreement between you and Bryndeli regarding the subject matter, and supersede any prior agreements or communications on that subject.</li>
-      <li><strong>Severability.</strong> If any provision of these Terms is held to be invalid or unenforceable, the remaining provisions will continue in full force and effect.</li>
-      <li><strong>No waiver.</strong> Failure to enforce any provision of these Terms is not a waiver of that provision or any other.</li>
-      <li><strong>Assignment.</strong> You may not assign or transfer these Terms without our prior written consent. We may assign these Terms in connection with a merger, acquisition, or sale of all or part of our business.</li>
-      <li><strong>Third parties.</strong> No third party has any rights to enforce these Terms under the Contracts (Rights of Third Parties) Act 1999.</li>
-      <li><strong>Force majeure.</strong> Neither party is liable for failure to perform due to causes beyond reasonable control, including acts of God, war, civil disturbance, or failure of internet infrastructure.</li>
-    </ul>
-
-    <h2 id="contact"><span class="section-num">xvii.</span>Contact</h2>
-    <p>For questions about these Terms, contact us at:</p>
-    <p>
-      <strong>Bryndeli Ltd</strong><br>
-      Telford, United Kingdom<br>
-      Email: <a href="mailto:hello@bryndeli.co.uk" class="link">hello@bryndeli.co.uk</a>
-    </p>
-
   </main>
 
-  <footer class="page-foot">
-    <span>© 2026 Bryndeli Ltd · Registered in England &amp; Wales</span>
-    <span>Made in England</span>
+  <footer class="site">
+    <div class="wrap">
+      <div class="fcols">
+        <div>
+          <span class="fbrand"><svg viewBox="0 0 200 200" aria-hidden="true"><circle class="ring-a" cx="100" cy="100" r="76" fill="none" stroke="#CFE0D6" stroke-width="11" stroke-linecap="round" stroke-dasharray="310 138"/><circle class="ring-b" cx="100" cy="100" r="48" fill="none" stroke="#CFE0D6" stroke-width="9" stroke-linecap="round" stroke-dasharray="206 88"/><circle class="core" cx="100" cy="100" r="17" fill="#C9614A"/></svg>bryndeli</span>
+          <p>Built in England, for the people who keep care going.</p>
+        </div>
+        <div>
+          <h4>Products</h4>
+          <ul><li><a href="/carers">Bryndeli Match for carers</a></li><li><a href="/hire">Bryndeli Match for hiring</a></li><li><a href="/circle">Bryndeli Circle</a></li></ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul><li><a href="/">Home</a></li><li><a href="mailto:hello@bryndeli.co.uk">hello@bryndeli.co.uk</a></li><li><a href="/privacy">Privacy</a></li><li><a href="/terms">Terms</a></li></ul>
+        </div>
+      </div>
+      <div class="fbase"><span>© 2026 Bryndeli Ltd · Registered in England &amp; Wales</span></div>
+    </div>
   </footer>
 
-</div>
-
-<script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
+  <script src="/assets/js/v2.js"></script>
+  <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
 </body>
 </html>
