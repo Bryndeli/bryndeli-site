@@ -15,7 +15,7 @@
   <meta name="twitter:title" content="Everyone caring for Mum knows what changed today. | Bryndeli Circle">
   <meta name="twitter:description" content="Bryndeli keeps your family and your carers on the same page. Set up the care plan once, and every carer can ask it questions on their phone.">
   <meta name="twitter:image" content="https://bryndeli.co.uk/assets/images/og-image.png">
-  <meta name="theme-color" content="#F8EDE0">
+  <meta name="theme-color" content="#FAF7F2">
   <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
   <link rel="apple-touch-icon" href="/assets/images/app-icon-180.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,8 +27,22 @@
   <div class="progress" id="progress"></div>
   <header class="nav" id="nav">
     <div class="wrap nav-in">
-      <a class="logo" href="/" aria-label="Bryndeli home"><svg viewBox="0 0 200 200" aria-hidden="true"><circle class="ring-a" cx="100" cy="100" r="76" fill="none" stroke="#2F5D4E" stroke-width="11" stroke-linecap="round" stroke-dasharray="310 138"/><circle class="ring-b" cx="100" cy="100" r="48" fill="none" stroke="#2F5D4E" stroke-width="9" stroke-linecap="round" stroke-dasharray="206 88"/><circle class="core" cx="100" cy="100" r="17" fill="#C9614A"/></svg>bryndeli<span class="tag">Circle</span></a>
-      <nav class="nav-links" aria-label="Main"><a class="cta" href="#waitlist">Join early access</a></nav>
+      <a class="logo" href="/" aria-label="Bryndeli home"><svg viewBox="0 0 200 200" aria-hidden="true"><circle class="ring-a" cx="100" cy="100" r="76" fill="none" stroke="#2F5D4E" stroke-width="11" stroke-linecap="round" stroke-dasharray="310 138"/><circle class="ring-b" cx="100" cy="100" r="48" fill="none" stroke="#2F5D4E" stroke-width="9" stroke-linecap="round" stroke-dasharray="206 88"/><circle class="core" cx="100" cy="100" r="17" fill="#C9614A"/></svg>bryndeli</a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="/carers">Bryndeli Match</a>
+        <a href="/circle" aria-current="page">Bryndeli Circle</a>
+        <a class="cta ghost" href="/hire">I'm hiring</a>
+      </nav>
+      <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+        <svg class="i-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <nav class="menu" id="menu" aria-label="Mobile">
+        <a href="/">Home</a>
+        <a href="/carers">Bryndeli Match</a>
+        <a href="/circle" aria-current="page">Bryndeli Circle</a>
+        <a href="/hire">I'm hiring</a>
+      </nav>
     </div>
   </header>
   <main>
@@ -37,36 +51,90 @@
         <span class="eyebrow fade"><i></i>Early access opening soon</span>
         <h1 data-split>Everyone caring for Mum knows <em>what changed today.</em></h1>
         <p class="lede fade" style="--d:900ms">Bryndeli keeps your family and your carers on the same page. Set up the care plan once, and every carer can ask it questions on their phone, see what's new since their last visit and leave a note for whoever comes next.</p>
-        <div class="actions fade" style="--d:1050ms"><a class="btn " data-magnet href="#waitlist">Join the early access list <span class="arr">→</span></a></div>
+        <div class="actions fade" style="--d:1050ms"><a class="btn" href="#waitlist">Join the early access list <span class="arr">→</span></a><a class="btn ghost" href="#pricing">See pricing</a></div>
         <p class="sub fade" style="--d:1150ms">£15 a month per household. Founding families pay £9 a month for their first year.</p>
       </div>
-      <div class="phone" role="img" aria-label="A carer's phone showing what changed since their last visit and an answer from the care plan">
-        <div class="phone-in" aria-hidden="true">
-          <div class="phone-head"><b>Mum's care</b><span>Tue, 9:02am</span></div>
-          <div class="bub note" style="--t:.6s"><small>Since your last visit</small><p>GP has added a new morning tablet. Check the blister pack before breakfast.</p><p>Small fall on Sunday evening, no injury. Walking frame in every room for now.</p></div>
-          <div class="bub q" style="--t:1.8s">Can Mum have ibuprofen for her knee?</div>
-          <span class="typing"><i></i><i></i><i></i></span>
-          <div class="bub a" style="--t:4.6s">Her care plan says no ibuprofen. Paracetamol is fine as prescribed. If the pain continues, let Sarah know.</div>
-          <div class="bub leave" style="--t:5.6s">Leave a note for the next carer…</div>
-        </div>
+      <div class="care-circle fade" style="--d:300ms" role="img" aria-label="Mum at the centre of her care circle: Sarah her daughter, Jo her PA, Tom her son and Dee from the agency. Updates appear as they happen, like Jo saying tea and medication are done at 4:10pm.">
+        <svg class="cc-rings" viewBox="0 0 200 200" aria-hidden="true">
+          <circle cx="100" cy="100" r="92" fill="none" stroke="#2F5D4E" stroke-opacity=".18" stroke-dasharray="2 7"/>
+          <circle class="ring-a" cx="100" cy="100" r="76" fill="none" stroke="#2F5D4E" stroke-opacity=".35" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="310 138"/>
+          <circle class="ring-b" cx="100" cy="100" r="48" fill="none" stroke="#2F5D4E" stroke-opacity=".3" stroke-width="2" stroke-linecap="round" stroke-dasharray="206 88"/>
+          <g class="cc-links" stroke="#C9614A" stroke-width=".9" stroke-dasharray="2 4" stroke-linecap="round">
+            <path d="M100 24V82"/><path d="M176 100H118"/><path d="M26 86L82 97"/><path d="M112 175L103 118"/>
+          </g>
+        </svg>
+        <div class="cc-mum" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 12 5a5.5 5.5 0 0 0-10 3.5c0 2.3 1.5 4 3 5.5l7 7z"/></svg><b>Mum</b></div>
+        <div class="cc-p" style="left:50%;top:12%" aria-hidden="true"><span class="cc-av">S</span><small><b>Sarah</b> daughter</small></div>
+        <div class="cc-p" style="left:88%;top:50%" aria-hidden="true"><span class="cc-av t">J</span><small><b>Jo</b> PA</small></div>
+        <div class="cc-p" style="left:13%;top:43%" aria-hidden="true"><span class="cc-av h">T</span><small><b>Tom</b> son</small></div>
+        <div class="cc-p" style="left:56%;top:87.5%" aria-hidden="true"><span class="cc-av b">D</span><small><b>Dee</b> agency carer</small></div>
+        <div class="cc-bub cb1" aria-hidden="true"><b>Jo · 4:10pm</b>Tea and meds done <i></i></div>
+        <div class="cc-bub cb2" aria-hidden="true"><b>Sarah · 9:02am</b>GP added a new morning tablet</div>
+        <div class="cc-bub cb3" aria-hidden="true"><b>Dee · 6:30pm</b>Read the handover note <i></i></div>
       </div>
     </section>
 
     <section class="sec band">
       <div class="wrap">
-        <p class="kicker rv">The problem</p>
-        <div class="story">
-          <h2 class="rv" style="--rd:80ms;max-width:760px">You shouldn't have to be the only one who knows.</h2>
-          <p class="rv" style="--rd:120ms">You're organising care around a job, a family and a group chat that never stops. A new tablet from the GP, a fall on Tuesday, a carer who's never met Dad before. The important things live in your head, a notebook by the kettle and 300 WhatsApp messages. When something gets missed, you're the one who finds out.</p>
+        <div class="story2">
+          <div class="story">
+            <p class="kicker rv">Sound familiar?</p>
+            <h2 class="rv" style="--rd:80ms;max-width:760px">You shouldn't have to be the only one who knows.</h2>
+            <p class="rv" style="--rd:120ms">You're organising care around a job, a family and a group chat that never stops. A new tablet from the GP, a fall on Tuesday, a carer who's never met Dad before. The important things live in your head, a notebook by the kettle and 300 WhatsApp messages. When something gets missed, you're the one who finds out.</p>
+          </div>
+          <div class="scatter rv" style="--rd:160ms">
+            <small>Where the important things live today</small>
+            <div><span class="ico t"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 2a3.5 3.5 0 0 0-3.4 4.3A3.5 3.5 0 0 0 4 12a3.5 3.5 0 0 0 3 5.5A3.5 3.5 0 0 0 12 20V4.5A2.5 2.5 0 0 0 9.5 2z"/><path d="M14.5 2a3.5 3.5 0 0 1 3.4 4.3A3.5 3.5 0 0 1 20 12a3.5 3.5 0 0 1-3 5.5A3.5 3.5 0 0 1 12 20"/></svg></span>Your head</div>
+            <div><span class="ico b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h12a2 2 0 0 1 2 2v14H6a2 2 0 0 1-2-2z"/><path d="M8 8h6M8 12h6"/></svg></span>A notebook by the kettle</div>
+            <div><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>300 WhatsApp messages</div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="sec">
-      <div class="wrap light">
+    <section class="sec how-journey" id="how">
+      <div class="wrap">
         <p class="kicker rv">How it works</p>
         <h2 class="rv" style="--rd:80ms">Set it up once. <em>Everyone stays current.</em></h2>
-        <div class="steps rv"><article class="step"><span class="n">1</span><h3>Add the care plan</h3><p>Upload what you already have, whether that's a care plan, GP letters or your own notes. Bryndeli organises it.</p></article><article class="step"><span class="n">2</span><h3>Invite the team</h3><p>Siblings, PAs, private carers and agency staff each get their own login on their phone. There's no app store download.</p></article><article class="step"><span class="n">3</span><h3>Everyone stays current</h3><p>Carers ask questions like “Can Dad have ibuprofen?” and get answers from his plan. They see what changed since their last visit and leave a short note for the next person.</p></article></div>
+        <ol class="journey">
+          <li class="jstep rv">
+            <div class="jtext"><span class="jn">1</span><h3>Add the care plan</h3><p>Upload what you already have, whether that's a care plan, GP letters or your own notes. Bryndeli organises it.</p></div>
+            <div class="jvis" aria-hidden="true">
+              <div class="jcard">
+                <small class="jlbl">You upload</small>
+                <div class="jfile"><span class="ico"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg></span>Care plan.pdf<em>Added</em></div>
+                <div class="jfile"><span class="ico b"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg></span>GP letter, November.pdf<em>Added</em></div>
+                <div class="jfile"><span class="ico t"><svg viewBox="0 0 24 24"><path d="M4 20l4-1 11-11a2.1 2.1 0 0 0-3-3L5 16l-1 4z"/></svg></span>Sarah's notes<em>Added</em></div>
+                <small class="jlbl t">Bryndeli organises it into</small>
+                <div class="jchips"><span class="on">Medication</span><span class="on">Mobility</span><span class="on">Daily routine</span><span class="on">Contacts</span></div>
+              </div>
+            </div>
+          </li>
+          <li class="jstep rv">
+            <div class="jtext"><span class="jn">2</span><h3>Invite the team</h3><p>Siblings, PAs, private carers and agency staff each get their own login on their phone. There's no app store download.</p></div>
+            <div class="jvis" aria-hidden="true">
+              <div class="jcard">
+                <small class="jlbl">Mum's circle</small>
+                <div class="jperson"><span class="jav">S</span><div><b>Sarah</b><small>Daughter</small></div><em>Organiser</em></div>
+                <div class="jperson"><span class="jav t">J</span><div><b>Jo</b><small>Personal assistant</small></div><em>Joined</em></div>
+                <div class="jperson"><span class="jav b">D</span><div><b>Dee</b><small>Agency carer</small></div><em>Joined</em></div>
+                <div class="jperson"><span class="jav h">T</span><div><b>Tom</b><small>Son</small></div><em class="wait">Invite sent</em></div>
+                <div class="jnote">They join from a link by text. No app to download.</div>
+              </div>
+            </div>
+          </li>
+          <li class="jstep rv">
+            <div class="jtext"><span class="jn">3</span><h3>Everyone stays current</h3><p>Carers ask questions like “Can Dad have ibuprofen?” and get answers from his plan. They see what changed since their last visit and leave a short note for the next person.</p></div>
+            <div class="jvis" aria-hidden="true">
+              <div class="jcard">
+                <div class="jsince"><small class="jlbl t">Since your last visit</small>GP has added a new morning tablet. Check the blister pack before breakfast.</div>
+                <div class="jq">Can Dad have ibuprofen for his knee?</div>
+                <div class="ja">His care plan says no ibuprofen. Paracetamol is fine as prescribed. If the pain continues, let Sarah know.</div>
+                <div class="jadd">Leave a note for the next carer…</div>
+              </div>
+            </div>
+          </li>
+        </ol>
       </div>
     </section>
 
@@ -74,23 +142,27 @@
       <div class="wrap">
         <p class="kicker rv">Who it's for</p>
         <h2 class="rv" style="--rd:80ms">Made for families who run care themselves</h2>
-        <div class="pills rv" style="margin-top:40px"><span style="--k:0;background:rgba(248,237,224,.08);color:var(--oat);border-color:rgba(248,237,224,.2);box-shadow:none">Families who employ their own personal assistants, through direct payments or their own money</span><span style="--k:1;background:rgba(248,237,224,.08);color:var(--oat);border-color:rgba(248,237,224,.2);box-shadow:none">Adult children organising a parent's care at home, often from a distance</span><span style="--k:2;background:rgba(248,237,224,.08);color:var(--oat);border-color:rgba(248,237,224,.2);box-shadow:none">Anyone whose relative's care is spread across family, private carers and agency visits</span></div>
+        <div class="tiles">
+          <div class="tile rv"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="20" height="13" rx="2"/><path d="M2 10h20M6 15h4"/></svg></span>Families who employ their own personal assistants, through direct payments or their own money</div>
+          <div class="tile rv" style="--rd:100ms"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>Adult children organising a parent's care at home, often from a distance</div>
+          <div class="tile rv" style="--rd:200ms"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M15 14.5c2.8 0 5 2.2 5 5"/></svg></span>Anyone whose relative's care is spread across family, private carers and agency visits</div>
+        </div>
       </div>
     </section>
 
-    <section class="sec">
+    <section class="sec" id="pricing">
       <div class="wrap">
         <p class="kicker rv">Pricing</p>
         <h2 class="rv" style="--rd:80ms">Simple pricing</h2>
         <div class="prices">
-          <article class="price feat rv"><span class="badge">Limited places</span><h3>Founding family</h3><div class="amt">£9<small>a month for 12 months</small></div><p>Everything, up to 10 carers, and a direct say in what we build next.</p></article>
+          <article class="price feat rv"><span class="badge">Limited places</span><h3>Founding family</h3><div class="amt">£9<small>a month for 12 months</small></div><p>Everything, up to 10 carers, and a direct say in what we build next.</p><a class="btn" href="#waitlist" style="margin-top:22px;position:relative;z-index:1;background:var(--oat);color:var(--pine-deep)">Claim a founding place <span class="arr">→</span></a></article>
           <article class="price rv" style="--rd:120ms"><span class="kicker">Standard</span><h3>Household</h3><div class="amt">£15<small>a month</small></div><p>Everything, up to 10 carers.</p></article>
         </div>
       </div>
     </section>
 
     <section class="sec band">
-      <div class="wrap">
+      <div class="wrap faq-wrap">
         <p class="kicker rv">FAQ</p>
         <h2 class="rv" style="--rd:80ms">Questions</h2>
         <div class="faq"><details class="rv" style="--rd:0ms"><summary>Is this for care agencies?</summary><p>No. This version is for families who organise care themselves.</p></details><details class="rv" style="--rd:70ms"><summary>Can I pay with direct payments?</summary><p>That depends on your council and your care and support plan. We'll help you make the case.</p></details><details class="rv" style="--rd:140ms"><summary>Where is our information kept?</summary><p>On servers in Europe, encrypted and only visible to people you invite.</p></details><details class="rv" style="--rd:210ms"><summary>When can we start?</summary><p>We're opening to founding families in small groups early next year.</p></details></div>
@@ -137,10 +209,23 @@
       </div>
     </section>
   </main>
-  <footer>
-    <div class="wrap foot">
-      <span>© 2026 Bryndeli Ltd</span>
-      <span><a href="/">Bryndeli</a> · <a href="/carers">Bryndeli Match</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></span>
+  <footer class="site">
+    <div class="wrap">
+      <div class="fcols">
+        <div>
+          <span class="fbrand"><svg viewBox="0 0 200 200" aria-hidden="true"><circle class="ring-a" cx="100" cy="100" r="76" fill="none" stroke="#CFE0D6" stroke-width="11" stroke-linecap="round" stroke-dasharray="310 138"/><circle class="ring-b" cx="100" cy="100" r="48" fill="none" stroke="#CFE0D6" stroke-width="9" stroke-linecap="round" stroke-dasharray="206 88"/><circle class="core" cx="100" cy="100" r="17" fill="#C9614A"/></svg>bryndeli</span>
+          <p>Built in England, for the people who keep care going.</p>
+        </div>
+        <div>
+          <h4>Products</h4>
+          <ul><li><a href="/carers">Bryndeli Match for carers</a></li><li><a href="/hire">Bryndeli Match for hiring</a></li><li><a href="/circle">Bryndeli Circle</a></li></ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul><li><a href="/">Home</a></li><li><a href="mailto:hello@bryndeli.co.uk">hello@bryndeli.co.uk</a></li><li><a href="/privacy">Privacy</a></li><li><a href="/terms">Terms</a></li></ul>
+        </div>
+      </div>
+      <div class="fbase"><span>© 2026 Bryndeli Ltd · Registered in England &amp; Wales</span></div>
     </div>
   </footer>
   <script src="/assets/js/v2.js"></script>
