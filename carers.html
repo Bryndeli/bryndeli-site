@@ -52,7 +52,7 @@
         <span class="eyebrow fade"><i></i>For carers · Telford and Shropshire</span>
         <h1 data-split>Find care work that fits <em>your life.</em></h1>
         <p class="lede fade" style="--d:900ms">Tell us what you're looking for once. We'll introduce you to families, agencies and care homes nearby when something fits.</p>
-        <div class="actions fade" style="--d:1050ms"><a class="btn join-link" href="#join">Join free in 2 minutes <span class="arr">→</span></a><a class="btn ghost" href="#how">How it works</a></div>
+        <div class="actions fade" style="--d:1050ms"><a class="btn" href="/go/carer-signup">Join free in 2 minutes <span class="arr">→</span></a><a class="btn ghost" href="#how">How it works</a></div>
         <div class="hero-ticks fade" style="--d:1150ms"><span>Always free</span><span>No documents to start</span><span>Local roles only</span></div>
       </div>
       <div class="phone flat" role="img" aria-label="A carer's phone showing a new introduction for day shifts near TF4 and their checks: ID, right to work and DBS status done, references 1 of 2">
@@ -170,7 +170,7 @@
           <svg class="sym" viewBox="0 0 200 200" aria-hidden="true"><circle class="ring-a" cx="100" cy="100" r="76" fill="none" stroke-width="11" stroke-linecap="round" stroke-dasharray="310 138"/><circle class="ring-b" cx="100" cy="100" r="48" fill="none" stroke-width="9" stroke-linecap="round" stroke-dasharray="206 88"/><circle class="core" cx="100" cy="100" r="17"/></svg>
           <h2>Ready when you are</h2>
           <p>Two minutes, no documents, always free.</p>
-          <a class="btn join-link" href="#join">Join Bryndeli Match <span class="arr">→</span></a>
+          <a class="btn" href="/go/carer-signup">Join Bryndeli Match <span class="arr">→</span></a>
           <a class="link" href="/privacy#carers">How we use your information</a>
         </div>
       </div>
@@ -196,11 +196,5 @@
     </div>
   </footer>
   <script src="/assets/js/v2.js"></script>
-  <script>
-    fetch("/api/config").then(r => r.json()).then(({ carerSignupUrl }) => {
-      if (!carerSignupUrl) return;
-      document.querySelectorAll(".join-link").forEach(a => a.href = carerSignupUrl);
-    }).catch(() => {});
-  </script>
 </body>
 </html>
