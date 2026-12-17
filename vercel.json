@@ -73,5 +73,11 @@
       "destination": "/legal/terms",
       "permanent": false
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/go/:app",
+      "destination": "/api/go?app=:app"
+    }
   ]
 }
