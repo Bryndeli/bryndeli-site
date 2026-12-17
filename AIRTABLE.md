@@ -29,7 +29,7 @@ If these variables are not set, `/hire` shows `Requests open soon` and no record
 
 ## Bryndeli Match carer sign-up
 
-Set `CARER_SIGNUP_URL` in Vercel to the external carer sign-up form URL. If it is unset, Join buttons on `/carers` scroll to `#join`.
+Join buttons on `/carers` go to `/go/carer-signup`: `CARER_SIGNUP_URL` if set, otherwise `MATCH_APP_URL`.
 
 ## Bryndeli Circle / Families waitlist
 

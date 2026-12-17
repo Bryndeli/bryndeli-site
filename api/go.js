@@ -19,9 +19,12 @@ const TARGETS = {
     env: "COMPANION_APP_URL",
     fallback: "/",
   },
+  // Carer sign up: CARER_SIGNUP_URL if set, otherwise the Match app.
   "carer-signup": {
     env: "CARER_SIGNUP_URL",
-    fallback: "/carers#join",
+    alt: "MATCH_APP_URL",
+    live: "https://match.bryndeli.app",
+    fallback: "/carers",
   },
 };
 
@@ -44,7 +47,9 @@ module.exports = (req, res) => {
     return;
   }
 
-  const destination = httpsUrl(process.env[target.env]) || httpsUrl(target.live);
+  const destination = httpsUrl(process.env[target.env]) ||
+    (target.alt && httpsUrl(process.env[target.alt])) ||
+    httpsUrl(target.live);
   let location = target.fallback;
   if (destination) {
     // Pass campaign tags through, but never the routing parameter.
